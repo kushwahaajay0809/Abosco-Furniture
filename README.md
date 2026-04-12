@@ -1,7 +1,5 @@
 # 🪑 Abosco Furniture Website
 
-A modern and responsive furniture business website built with **Python** and **Django** to showcase furniture products, company services, and customer contact details.
-
 ---
 
 ## 🚀 Features
